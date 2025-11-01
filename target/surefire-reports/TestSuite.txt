@@ -1,0 +1,42 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 108.953 s <<< FAILURE! - in TestSuite
+makeOrderLoggedWithThreeItems(io.evershop.tests.OrderTest)  Time elapsed: 20.784 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='Toastify__toast-body']/div/a[contains(text(),'Continue Shopping')]"}
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ef3fa56c9a3183c36aecbaa600eb1d8e, findElement {value=//div[@class='Toastify__toast-body']/div/a[contains(text(),'Continue Shopping')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\uchim\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56659}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56659/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef3fa56c9a3183c36aecbaa600eb1d8e
+	at io.evershop.tests.OrderTest.makeOrderLoggedWithThreeItems(OrderTest.java:26)
+
+doRegisterNewAccountRequiredFields(io.evershop.tests.RegisterTest)  Time elapsed: 17.717 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"//h1[@class='text-center']"}
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [72d6d4b258772ba6e2d52f35a6483e1d, findElement {value=//h1[@class='text-center'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.157 (e533e98b126..., userDataDir: C:\Users\uchim\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56688}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56688/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 72d6d4b258772ba6e2d52f35a6483e1d
+	at io.evershop.tests.RegisterTest.doRegisterNewAccountRequiredFields(RegisterTest.java:32)
+
+doLoginWithValidCredentials(io.evershop.tests.SingInTest)  Time elapsed: 14.627 s  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at io.evershop.tests.SingInTest.doLoginWithValidCredentials(SingInTest.java:25)
+
+doLoginWithInValidCredentials(io.evershop.tests.SingInTest)  Time elapsed: 14.486 s  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at io.evershop.tests.SingInTest.doLoginWithInValidCredentials(SingInTest.java:38)
+
+doLoginWithInValidCredentials(io.evershop.tests.SingInTest)  Time elapsed: 14.383 s  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at io.evershop.tests.SingInTest.doLoginWithInValidCredentials(SingInTest.java:38)
+
